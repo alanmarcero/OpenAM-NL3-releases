@@ -22,7 +22,7 @@ All plugins in this collection are in beta. Behavior and layout can change betwe
 - Dual Unison and Chord Memory: `NL3 UNISON` provides the 5-virtual-voice stereo ensemble with zero voice cost, while `UNISON STACK` (`1-24`) stacks up to 24 voices per note across a 576-voice pool with front-panel `Spread` and `ANALOG` Unison Model control (**Analog 60% detune** default, **Analog full detune**, and **Classic**), Unison Vintage circuit variation, Unison Body fundamental steadying, and learnable Chord Memory.
 - Arpeggiator with direction, octave, clock-sync, 2/3/4-note sliding-window Sub-Arp, and clickable 16-step variable-length Mask grid, plus smooth asymptotic ADSR and Mod Env release tapers through `-96 dB`.
 - Playable 49-key keyboard (`C2-C6`) with a Pitch Stick and Mod Wheel. The click position on a key sets the velocity (44-127).
-- Pre-loaded with 256 programs (`Bank 1: NL3 rev3` and `Bank 2: NL2 for NL3`), bit-exact 261-byte OS v1.20 `.syx` / `.mid` import and export, all 95 hardware MIDI CCs, and right-click Lock Param, MIDI CC Assignment, and Value submenus.
+- Pre-loaded with 256 programs (`Bank 1: NL3 rev3` and `Bank 2: NL2 for NL3`), bit-exact 261-byte OS v1.20 `.syx` import and export, `.mid` import, all 95 hardware MIDI CCs, and right-click Lock Param, MIDI CC Assignment, and Value submenus.
 
 ## Formats and installation
 
